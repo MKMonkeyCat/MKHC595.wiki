@@ -15,3 +15,18 @@ const uint8_t clockPin = 4;
 // Create an instance of MK_HC595 with one shift register
 MK_HC595<1> hc595(dataPin, latchPin, clockPin);
 ```
+
+## Setting and Toggling Pins
+
+```cpp
+void setup() {
+  // Set pin state
+  hc595.set(0, HIGH);  // Set pin 0 to high
+}
+
+void loop() {
+  // Toggle all pins
+  hc595.toggleAll();
+  delay(1000);  // Delay for 1 second
+}
+```
